@@ -1,0 +1,814 @@
+{
+  "meta": {
+    "mode": "RETRIEVAL",
+    "mock": false,
+    "time": "2026-12-26T17:45:20+09:00",
+    "embedding": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "n_items": 18
+  },
+  "summary": {
+    "dense": {
+      "hit@1": 0.666667,
+      "hit@4": 0.722222,
+      "mrr": 0.694444,
+      "correctness": null,
+      "faithfulness": null,
+      "keyword": null,
+      "citation": null,
+      "refusal": null,
+      "over_refusal": null,
+      "tokens": null,
+      "cost_usd": null
+    },
+    "bm25": {
+      "hit@1": 0.833333,
+      "hit@4": 0.833333,
+      "mrr": 0.833333,
+      "correctness": null,
+      "faithfulness": null,
+      "keyword": null,
+      "citation": null,
+      "refusal": null,
+      "over_refusal": null,
+      "tokens": null,
+      "cost_usd": null
+    },
+    "hybrid": {
+      "hit@1": 0.722222,
+      "hit@4": 0.777778,
+      "mrr": 0.75,
+      "correctness": null,
+      "faithfulness": null,
+      "keyword": null,
+      "citation": null,
+      "refusal": null,
+      "over_refusal": null,
+      "tokens": null,
+      "cost_usd": null
+    }
+  },
+  "rows": {
+    "dense": [
+      {
+        "id": "d01",
+        "type": "direct",
+        "question": "StateGraph를 이루는 세 가지 요소는 무엇인가요?",
+        "retrieved": [
+          "01_langgraph_basics.md#State, Node, Edge",
+          "07_evaluation.md#골든셋",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란",
+          "01_langgraph_basics.md#컴파일과 실행"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d02",
+        "type": "direct",
+        "question": "리듀서를 지정하지 않으면 상태 키의 값은 어떻게 갱신되나요?",
+        "retrieved": [
+          "01_langgraph_basics.md#리듀서",
+          "08_llmops.md#프롬프트 버전 관리",
+          "02_langgraph_persistence.md#병렬 실행과 Send",
+          "08_llmops.md#회귀 방지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d03",
+        "type": "direct",
+        "question": "interrupt로 멈춘 그래프를 재개하면 노드는 어디서부터 실행되나요?",
+        "retrieved": [
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "01_langgraph_basics.md#컴파일과 실행",
+          "01_langgraph_basics.md#조건부 엣지"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d04",
+        "type": "direct",
+        "question": "recursion_limit을 넘으면 어떤 오류가 발생하나요?",
+        "retrieved": [
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "08_llmops.md#속도 제한과 재시도",
+          "01_langgraph_basics.md#조건부 엣지",
+          "01_langgraph_basics.md#리듀서"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d05",
+        "type": "direct",
+        "question": "슈퍼바이저 패턴의 단점은 무엇인가요?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "06_tracing.md#트레이스와 스팬",
+          "05_agentic_rag.md#Corrective RAG"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d06",
+        "type": "direct",
+        "question": "RRF는 두 검색 결과를 어떻게 합치나요?",
+        "retrieved": [
+          "04_rag.md#하이브리드 검색과 RRF",
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "05_agentic_rag.md#Corrective RAG",
+          "01_langgraph_basics.md#조건부 엣지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d07",
+        "type": "direct",
+        "question": "BM25가 약한 경우는 언제인가요?",
+        "retrieved": [
+          "04_rag.md#BM25",
+          "08_llmops.md#속도 제한과 재시도",
+          "07_evaluation.md#지연 시간 p50과 p95",
+          "08_llmops.md#회귀 방지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d08",
+        "type": "direct",
+        "question": "트레이스와 스팬의 차이를 설명해 주세요.",
+        "retrieved": [
+          "06_tracing.md#트레이스와 스팬",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "05_agentic_rag.md#답변 거절",
+          "03_multi_agent.md#멀티 에이전트를 쓰는 이유"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d09",
+        "type": "direct",
+        "question": "LangSmith로 자동 기록을 켜려면 어떤 환경변수가 필요한가요?",
+        "retrieved": [
+          "06_tracing.md#LangSmith",
+          "06_tracing.md#무엇을 기록하나",
+          "08_llmops.md#회귀 방지",
+          "03_multi_agent.md#멀티 에이전트를 쓰는 이유"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d10",
+        "type": "direct",
+        "question": "정답 문서가 2위에 있을 때 역순위 값은 얼마인가요?",
+        "retrieved": [
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "05_agentic_rag.md#답변 거절",
+          "07_evaluation.md#골든셋",
+          "06_tracing.md#트레이스로 디버깅하기"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d11",
+        "type": "direct",
+        "question": "정확성과 충실성은 어떻게 다른가요?",
+        "retrieved": [
+          "07_evaluation.md#정확성과 충실성",
+          "05_agentic_rag.md#답변 거절",
+          "07_evaluation.md#규칙 기반 평가",
+          "05_agentic_rag.md#충실성 검증기"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d12",
+        "type": "direct",
+        "question": "API에서 400 오류가 나면 재시도하는 게 좋은가요?",
+        "retrieved": [
+          "08_llmops.md#속도 제한과 재시도",
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "05_agentic_rag.md#충실성 검증기",
+          "06_tracing.md#민감정보 처리"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "a01",
+        "type": "ambiguous",
+        "question": "에이전트가 계속 뱅글뱅글 도는데 어떻게 막아?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "03_multi_agent.md#핸드오프와 네트워크 패턴",
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "06_tracing.md#트레이스와 스팬"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "a02",
+        "type": "ambiguous",
+        "question": "껐다 켜면 대화를 다 까먹어. 뭘 바꿔야 돼?",
+        "retrieved": [
+          "06_tracing.md#트레이스로 디버깅하기",
+          "05_agentic_rag.md#답변 거절",
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "03_multi_agent.md#라우터"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "a03",
+        "type": "ambiguous",
+        "question": "봇이 없는 말을 지어내는 걸 잡아내고 싶어",
+        "retrieved": [
+          "05_agentic_rag.md#출처 인용",
+          "04_rag.md#BM25",
+          "06_tracing.md#트레이스로 디버깅하기",
+          "04_rag.md#임베딩 검색"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "a04",
+        "type": "ambiguous",
+        "question": "돈이 너무 많이 나가는데 줄일 방법 있어?",
+        "retrieved": [
+          "08_llmops.md#비용 관리",
+          "03_multi_agent.md#라우터",
+          "03_multi_agent.md#멀티 에이전트를 쓰는 이유",
+          "08_llmops.md#회귀 방지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "m01",
+        "type": "multiturn",
+        "question": "그럼 중앙 조정자가 없는 건 뭐라고 해?",
+        "retrieved": [
+          "05_agentic_rag.md#답변 거절",
+          "06_tracing.md#트레이스로 디버깅하기",
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "05_agentic_rag.md#출처 인용"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "m02",
+        "type": "multiturn",
+        "question": "그거 단점은?",
+        "retrieved": [
+          "06_tracing.md#트레이스로 디버깅하기",
+          "05_agentic_rag.md#답변 거절",
+          "04_rag.md#질의 재작성",
+          "05_agentic_rag.md#관련성 판정기"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      }
+    ],
+    "bm25": [
+      {
+        "id": "d01",
+        "type": "direct",
+        "question": "StateGraph를 이루는 세 가지 요소는 무엇인가요?",
+        "retrieved": [
+          "01_langgraph_basics.md#State, Node, Edge",
+          "06_tracing.md#무엇을 기록하나",
+          "08_llmops.md#지표 기반 개선 절차",
+          "02_langgraph_persistence.md#thread_id와 멀티턴 대화"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d02",
+        "type": "direct",
+        "question": "리듀서를 지정하지 않으면 상태 키의 값은 어떻게 갱신되나요?",
+        "retrieved": [
+          "01_langgraph_basics.md#리듀서",
+          "02_langgraph_persistence.md#병렬 실행과 Send",
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "04_rag.md#RAG란"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d03",
+        "type": "direct",
+        "question": "interrupt로 멈춘 그래프를 재개하면 노드는 어디서부터 실행되나요?",
+        "retrieved": [
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "01_langgraph_basics.md#컴파일과 실행",
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d04",
+        "type": "direct",
+        "question": "recursion_limit을 넘으면 어떤 오류가 발생하나요?",
+        "retrieved": [
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "06_tracing.md#무엇을 기록하나",
+          "08_llmops.md#속도 제한과 재시도"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d05",
+        "type": "direct",
+        "question": "슈퍼바이저 패턴의 단점은 무엇인가요?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "06_tracing.md#무엇을 기록하나",
+          "03_multi_agent.md#핸드오프와 네트워크 패턴",
+          "08_llmops.md#LLMOps와 MLOps의 차이"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d06",
+        "type": "direct",
+        "question": "RRF는 두 검색 결과를 어떻게 합치나요?",
+        "retrieved": [
+          "04_rag.md#하이브리드 검색과 RRF",
+          "02_langgraph_persistence.md#병렬 실행과 Send",
+          "01_langgraph_basics.md#컴파일과 실행",
+          "07_evaluation.md#검색 지표 hit@k와 MRR"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d07",
+        "type": "direct",
+        "question": "BM25가 약한 경우는 언제인가요?",
+        "retrieved": [
+          "04_rag.md#BM25",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "04_rag.md#하이브리드 검색과 RRF",
+          "07_evaluation.md#지연 시간 p50과 p95"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d08",
+        "type": "direct",
+        "question": "트레이스와 스팬의 차이를 설명해 주세요.",
+        "retrieved": [
+          "06_tracing.md#트레이스와 스팬",
+          "06_tracing.md#OpenTelemetry",
+          "06_tracing.md#민감정보 처리",
+          "08_llmops.md#프롬프트 버전 관리"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d09",
+        "type": "direct",
+        "question": "LangSmith로 자동 기록을 켜려면 어떤 환경변수가 필요한가요?",
+        "retrieved": [
+          "06_tracing.md#LangSmith",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "02_langgraph_persistence.md#병렬 실행과 Send",
+          "01_langgraph_basics.md#조건부 엣지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d10",
+        "type": "direct",
+        "question": "정답 문서가 2위에 있을 때 역순위 값은 얼마인가요?",
+        "retrieved": [
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "06_tracing.md#트레이스로 디버깅하기",
+          "04_rag.md#하이브리드 검색과 RRF",
+          "07_evaluation.md#골든셋"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d11",
+        "type": "direct",
+        "question": "정확성과 충실성은 어떻게 다른가요?",
+        "retrieved": [
+          "07_evaluation.md#정확성과 충실성",
+          "05_agentic_rag.md#충실성 검증기",
+          "04_rag.md#질의 재작성",
+          "03_multi_agent.md#라우터"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d12",
+        "type": "direct",
+        "question": "API에서 400 오류가 나면 재시도하는 게 좋은가요?",
+        "retrieved": [
+          "08_llmops.md#속도 제한과 재시도",
+          "03_multi_agent.md#하네스",
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "08_llmops.md#비용 관리"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "a01",
+        "type": "ambiguous",
+        "question": "에이전트가 계속 뱅글뱅글 도는데 어떻게 막아?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "03_multi_agent.md#멀티 에이전트를 쓰는 이유",
+          "03_multi_agent.md#핸드오프와 네트워크 패턴",
+          "06_tracing.md#트레이스와 스팬"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "a02",
+        "type": "ambiguous",
+        "question": "껐다 켜면 대화를 다 까먹어. 뭘 바꿔야 돼?",
+        "retrieved": [
+          "02_langgraph_persistence.md#thread_id와 멀티턴 대화",
+          "04_rag.md#질의 재작성",
+          "01_langgraph_basics.md#리듀서",
+          "01_langgraph_basics.md#State, Node, Edge"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "a03",
+        "type": "ambiguous",
+        "question": "봇이 없는 말을 지어내는 걸 잡아내고 싶어",
+        "retrieved": [
+          "05_agentic_rag.md#답변 거절",
+          "01_langgraph_basics.md#컴파일과 실행",
+          "03_multi_agent.md#라우터",
+          "07_evaluation.md#골든셋"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "a04",
+        "type": "ambiguous",
+        "question": "돈이 너무 많이 나가는데 줄일 방법 있어?",
+        "retrieved": [
+          "06_tracing.md#트레이스와 스팬",
+          "06_tracing.md#트레이스로 디버깅하기",
+          "01_langgraph_basics.md#리듀서",
+          "04_rag.md#청킹"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "m01",
+        "type": "multiturn",
+        "question": "그럼 중앙 조정자가 없는 건 뭐라고 해?",
+        "retrieved": [
+          "03_multi_agent.md#핸드오프와 네트워크 패턴",
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "05_agentic_rag.md#출처 인용",
+          "07_evaluation.md#골든셋"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "m02",
+        "type": "multiturn",
+        "question": "그거 단점은?",
+        "retrieved": [
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란",
+          "01_langgraph_basics.md#State, Node, Edge",
+          "01_langgraph_basics.md#조건부 엣지"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "d01",
+        "type": "direct",
+        "question": "StateGraph를 이루는 세 가지 요소는 무엇인가요?",
+        "retrieved": [
+          "01_langgraph_basics.md#State, Node, Edge",
+          "08_llmops.md#지표 기반 개선 절차",
+          "06_tracing.md#무엇을 기록하나",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d02",
+        "type": "direct",
+        "question": "리듀서를 지정하지 않으면 상태 키의 값은 어떻게 갱신되나요?",
+        "retrieved": [
+          "01_langgraph_basics.md#리듀서",
+          "02_langgraph_persistence.md#병렬 실행과 Send",
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "05_agentic_rag.md#출처 인용"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d03",
+        "type": "direct",
+        "question": "interrupt로 멈춘 그래프를 재개하면 노드는 어디서부터 실행되나요?",
+        "retrieved": [
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "01_langgraph_basics.md#컴파일과 실행",
+          "01_langgraph_basics.md#조건부 엣지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d04",
+        "type": "direct",
+        "question": "recursion_limit을 넘으면 어떤 오류가 발생하나요?",
+        "retrieved": [
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "08_llmops.md#속도 제한과 재시도",
+          "01_langgraph_basics.md#리듀서",
+          "08_llmops.md#비용 관리"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d05",
+        "type": "direct",
+        "question": "슈퍼바이저 패턴의 단점은 무엇인가요?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "03_multi_agent.md#핸드오프와 네트워크 패턴",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d06",
+        "type": "direct",
+        "question": "RRF는 두 검색 결과를 어떻게 합치나요?",
+        "retrieved": [
+          "04_rag.md#하이브리드 검색과 RRF",
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "05_agentic_rag.md#Corrective RAG",
+          "01_langgraph_basics.md#조건부 엣지"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d07",
+        "type": "direct",
+        "question": "BM25가 약한 경우는 언제인가요?",
+        "retrieved": [
+          "04_rag.md#BM25",
+          "08_llmops.md#속도 제한과 재시도",
+          "07_evaluation.md#지연 시간 p50과 p95",
+          "04_rag.md#하이브리드 검색과 RRF"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d08",
+        "type": "direct",
+        "question": "트레이스와 스팬의 차이를 설명해 주세요.",
+        "retrieved": [
+          "06_tracing.md#트레이스와 스팬",
+          "08_llmops.md#프롬프트 버전 관리",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "03_multi_agent.md#핸드오프와 네트워크 패턴"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d09",
+        "type": "direct",
+        "question": "LangSmith로 자동 기록을 켜려면 어떤 환경변수가 필요한가요?",
+        "retrieved": [
+          "06_tracing.md#LangSmith",
+          "06_tracing.md#무엇을 기록하나",
+          "08_llmops.md#LLMOps와 MLOps의 차이",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d10",
+        "type": "direct",
+        "question": "정답 문서가 2위에 있을 때 역순위 값은 얼마인가요?",
+        "retrieved": [
+          "07_evaluation.md#검색 지표 hit@k와 MRR",
+          "06_tracing.md#트레이스로 디버깅하기",
+          "07_evaluation.md#골든셋",
+          "05_agentic_rag.md#답변 거절"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d11",
+        "type": "direct",
+        "question": "정확성과 충실성은 어떻게 다른가요?",
+        "retrieved": [
+          "07_evaluation.md#정확성과 충실성",
+          "05_agentic_rag.md#충실성 검증기",
+          "03_multi_agent.md#라우터",
+          "07_evaluation.md#규칙 기반 평가"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d12",
+        "type": "direct",
+        "question": "API에서 400 오류가 나면 재시도하는 게 좋은가요?",
+        "retrieved": [
+          "08_llmops.md#속도 제한과 재시도",
+          "02_langgraph_persistence.md#무한 루프 방지",
+          "08_llmops.md#비용 관리",
+          "06_tracing.md#민감정보 처리"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "a01",
+        "type": "ambiguous",
+        "question": "에이전트가 계속 뱅글뱅글 도는데 어떻게 막아?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "03_multi_agent.md#핸드오프와 네트워크 패턴",
+          "03_multi_agent.md#멀티 에이전트를 쓰는 이유",
+          "06_tracing.md#트레이스와 스팬"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "a02",
+        "type": "ambiguous",
+        "question": "껐다 켜면 대화를 다 까먹어. 뭘 바꿔야 돼?",
+        "retrieved": [
+          "02_langgraph_persistence.md#thread_id와 멀티턴 대화",
+          "04_rag.md#질의 재작성",
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "03_multi_agent.md#라우터"
+        ],
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "a03",
+        "type": "ambiguous",
+        "question": "봇이 없는 말을 지어내는 걸 잡아내고 싶어",
+        "retrieved": [
+          "03_multi_agent.md#라우터",
+          "05_agentic_rag.md#답변 거절",
+          "04_rag.md#청킹",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "a04",
+        "type": "ambiguous",
+        "question": "돈이 너무 많이 나가는데 줄일 방법 있어?",
+        "retrieved": [
+          "03_multi_agent.md#라우터",
+          "06_tracing.md#트레이스로 디버깅하기",
+          "04_rag.md#청킹",
+          "08_llmops.md#속도 제한과 재시도"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "m01",
+        "type": "multiturn",
+        "question": "그럼 중앙 조정자가 없는 건 뭐라고 해?",
+        "retrieved": [
+          "03_multi_agent.md#슈퍼바이저 패턴",
+          "05_agentic_rag.md#답변 거절",
+          "05_agentic_rag.md#출처 인용",
+          "05_agentic_rag.md#관련성 판정기"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "m02",
+        "type": "multiturn",
+        "question": "그거 단점은?",
+        "retrieved": [
+          "02_langgraph_persistence.md#사람 개입(Human-in-the-loop)",
+          "04_rag.md#질의 재작성",
+          "01_langgraph_basics.md#상태 기반 오케스트레이션이란",
+          "08_llmops.md#LLMOps와 MLOps의 차이"
+        ],
+        "hit@1": 0.0,
+        "hit@4": 0.0,
+        "mrr": 0.0
+      }
+    ]
+  }
+}

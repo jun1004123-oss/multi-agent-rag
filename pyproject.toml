@@ -1,0 +1,24 @@
+[project]
+name = "multi-agent-rag"
+version = "0.1.0"
+description = "LangGraph 멀티 에이전트 RAG 챗봇 PoC (로컬 트레이싱 + 자동 평가)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=1.0",
+    "fastembed>=0.7",
+    "langgraph>=1.3",
+    "numpy>=2.0",
+    "python-dotenv>=1.2",
+    "streamlit>=1.69",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

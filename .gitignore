@@ -1,0 +1,14 @@
+# 비밀값
+.env
+
+# 파이썬
+.venv/
+__pycache__/
+.pytest_cache/
+
+# 실행 산출물 (제출용 샘플은 samples/ 에 보관)
+.cache/
+traces/
+reports/
+
+.DS_Store
